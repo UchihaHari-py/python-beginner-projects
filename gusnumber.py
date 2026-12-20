@@ -1,4 +1,4 @@
-#number gussing game with python
+#number guessing game with python
 import random
 
 print("🎲 Gusnum game")
