@@ -1,2 +1,2 @@
 # python-beginner-projects
-A simple begginer projects in python 
+A simple beginer projects in python 
