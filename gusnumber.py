@@ -1,14 +1,11 @@
 #number guessing game with python
 import random
-
 print("🎲 Gusnum game")
 print("1.start\n2.exit")
 #random number 1-100
 def secnum():
     secval=random.randint(1,100)
     return secval
-
-
 while True:
     userval=input("Enter game start or exit: ").strip().lower()
     if userval=="exit" or userval=="2":
